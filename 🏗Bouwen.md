@@ -8,7 +8,8 @@ schets om nieuwe ideeën te verkennen
 * HTML
 * CSS
 * JS
-Hulpmiddel:
+
+### Hulpmiddel:
 * Vs code
 * Fgma 
 * Paper schets
