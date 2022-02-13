@@ -16,6 +16,7 @@ Hulpmiddel:
 Het is nieuwe uitdagingen voor me daarom zoek ik op internet en youtub om fetching API te leren. 
 
 const api="https://tribe.api.fdnd.nl/v1/member"
+
 const h1 =document.querySelector('h1')
 get()
 async function get(){
