@@ -1,8 +1,13 @@
 ###  Na analyseer de opdracht ,ik denk om een nette, simple , comfortable en formal visitekaartje. Om dit idee to implementeren ,  ik ben volgende strategie volgen :
+
 1. Houd de design simple.
+
 2. Gebruik duidelijke kleuren die leesbaar en comfortabel voor ogen.
+
 3.Responsive .
+
 4.schets om nieuwe ideeën te verkennen
+
 
 ### Ik gebruik :
 * HTML
