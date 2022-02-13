@@ -3,3 +3,4 @@
 * Gebruik duidelijke kleuren die leesbaar en comfortabel voor ogen.
 Responsive .
 * schets om nieuwe ideeën te verkennen
+![visitekaartje schets](https://github.com/Yasser-Slaymen/connect-your-tribe-fdnd-visitekaartje/blob/main/wiki/PM.jpeg)
